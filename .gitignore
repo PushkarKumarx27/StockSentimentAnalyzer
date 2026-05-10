@@ -1,0 +1,7 @@
+.env
+__pycache__/
+data/raw/
+data/r_wallstreetbets_posts.csv/
+.ipynb_checkpoints/
+*.pyc
+venv/

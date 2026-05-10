@@ -1,0 +1,14 @@
+pandas
+numpy
+yfinance
+vaderSentiment
+nltk
+requests
+praw
+scikit-learn
+xgboost
+streamlit
+plotly
+python-dotenv
+matplotlib
+seaborn
