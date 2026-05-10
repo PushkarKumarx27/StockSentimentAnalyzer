@@ -3,7 +3,7 @@
 An end-to-end Data Science project that predicts stock price movements using sentiment analysis of Reddit discussions (r/wallstreetbets).
 
 ## 🚀 Live Demo
-[Insert your Streamlit Cloud Link Here]
+https://stocksentimentanalyzer-wmdjymtwrmjbrqjvfuu3xu.streamlit.app/
 
 ## 🛠️ Features
 - **Data Pipeline**: Scrapes/Processes Reddit data and fetches Yahoo Finance stock prices.
