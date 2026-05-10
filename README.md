@@ -3,11 +3,16 @@
 ### 💡 What is it?
 SentimentIQ is a professional-grade fintech intelligence tool that bridges the gap between **social media sentiment** and **stock market performance**. It captures the "voice of the retail investor" from Reddit's r/wallstreetbets and analyzes it using Machine Learning to predict short-term price movements for major stocks like AAPL, TSLA, and AMZN.
 
+<<<<<<< HEAD
 ### 🎯 What problem does it solve?
 Retail trading is often driven by "hype" and social momentum, which moves faster than traditional financial reports. Individual investors often struggle to:
 1. **Filter through the noise**: Processing thousands of daily posts manually is impossible.
 2. **Quantify "Hype"**: How do you turn a thousands of comments into a single "Bullish" or "Bearish" score?
 3. **Connect the Dots**: It's hard to see if a spike in social discussion actually correlates with a price drop or gain the next day.
+=======
+## 🚀 Live Demo
+https://stocksentimentanalyzer-wmdjymtwrmjbrqjvfuu3xu.streamlit.app/
+>>>>>>> 09cc2cd9d7cdd82acf323b9a3cb04bf25650c637
 
 **SentimentIQ automates this entire process**, giving users a quantified, data-driven view of market "mood."
 
